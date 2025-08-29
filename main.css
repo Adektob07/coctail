@@ -1,0 +1,173 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    line-height: 1.7;
+    color:#fff;
+}
+
+a{
+    text-decoration: none;
+    color:#666;
+}
+#content{
+    background: #3d3d3d;
+}
+.container{
+    background: #3d3d3d;
+    display:flex;
+    max-width: 1100px;
+    margin:auto;
+    justify-content: space-between;
+    align-items: center;
+    padding:0.5rem;
+
+}
+h1{
+    color:#fff;
+    font-weight: normal;
+}
+.span{
+    color:  rgb(202, 60, 60);
+}
+#nav-bar ul{
+    list-style: none;
+    display:flex;
+    justify-content: center;
+    align-items: center; 
+}
+
+#nav-bar ul li a{
+    margin:0.6rem;
+    font-weight: normal;
+    font-size: 0.9rem;
+}
+
+ul li a:hover{
+    color:#fff;
+}
+
+.current{
+    color: #eee;
+}
+.btn{
+    display:inline-block;
+    background: rgb(202, 60, 60);
+    border:none;
+    padding:0.5rem 1rem;
+    border-radius: 0.3rem;
+    cursor: pointer;
+}
+.btn a{
+    color:#fff;   
+}
+
+#section{
+    color:#666;
+    margin:auto;
+    max-width:1000px;
+    border-radius: 0.3rem;
+    background: #eee;
+    margin:3rem auto;
+    padding-bottom:3rem;
+
+    
+}
+
+#section h2{
+    font-weight: normal;
+    text-align: center;
+    color:#3d3d3d;
+}
+
+
+.py-2{
+    padding:4rem 2rem;
+}
+
+label{
+    display:block;
+}
+input{
+    width:100%;
+    border:none;
+    padding:0.7rem;
+    border-radius: 0.3rem;
+    margin-top:0.6rem;
+    outline: 1px solid #666;
+}
+
+
+.btn-success{
+    width:100%;
+    background: rgb(148, 203, 65);
+    border:none;
+    padding:0.7rem;
+    color:#fff;
+    margin-top:2rem;
+    border-radius: 0.3rem;
+    font-weight: bold;
+    font-size:0.8rem;
+    cursor: pointer;
+}
+
+.foot h1{
+    font-size:1.5rem;
+}
+
+.error{
+    text-align: center;
+    width:100%;
+    background: rgb(202, 60, 60);
+    color:#fff;
+    padding:0.5rem;
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+}
+
+#res-wrap h1{
+    color:#3d3d3d;
+    text-align: center;
+}
+
+.contain{
+    max-width: 800px;
+    
+    
+}
+
+.show{
+    
+    
+}
+
+.image{
+    width:100%
+}
+
+.card{
+    background: #fff;
+    padding:1rem;
+    border-radius: 0.3rem;
+}
+
+#results{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin:1.5rem;
+    grid-gap:1.5rem;
+}
+
+.card ul{
+    list-style: none;
+}
+
+.btn-btn{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}

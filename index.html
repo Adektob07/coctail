@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="main.css">
+    <title>Coctail</title>
+</head>
+
+<body>
+    <header id="main">
+        <div id="content">  
+            <div class="container">
+                <div class="titlehead">
+                    <a href="index.html">
+                        <h1>PERFECT<span class="span">COCKTAIL</span></h1>
+                    </a>
+                </div>
+                <nav id="nav-bar">
+                    <ul class="nav-group">
+                        <li class="nav-list">
+                            <a href="index.html" class="current">COCTAIL NAME</a>
+                        </li>
+                        <li class="nav-list">
+                            <a href="ingredient.html">INGREDIENT</a>
+                        </li>
+                        <li class="nav-list">
+                            <a href="category.html">CATEGORY</a>
+                        </li>
+                        <li class="nav-list">
+                            <a href="alcohol.html">ALCOHOL / NON-ALCOHOL</a>
+                        </li>
+                    </ul>
+                </nav>
+                    <div>
+                        <button class="btn"><a href="">MY FAVORITES</a></button>
+                    </div>
+            </div>
+        </div>
+    </header>
+    <section id="section">
+        <div class="py-2">
+            <h2 class="texth">Search Coctails By Name</h2>
+            <form action="#" id="form-body">
+                <label for="name">Coctail Name:</label>
+                <input type="text" id= "search-coctail" class="search" placeholder="Eg. Magarita">
+    
+                <div>
+                    <input type="hidden" value="name" id="search" >
+                    <button class="btn-success">GET COCTAILS</button>
+                </div>
+            </form>
+        </div>
+
+        <div id="res-wrap" style="display:none;">
+            <h1>Results:</h1>
+            <div id="results"></div>
+        </div>
+
+    </section>
+    
+
+    <footer>
+        <div id="content">
+        <div class="container">
+          <div class="foot">
+            <h1>PERFECT<span class="span">COCKTAIL</span></h1>
+          </div> 
+          <p>All Rights Reserved</p>
+        </div>
+        </div>
+    </footer>
+    <script src ="script/coctail.js"></script>
+    <script src ="script/ui.js"></script>
+    <script src ="script/api.js"></script>
+
+</body>
+</html>
